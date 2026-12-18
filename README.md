@@ -10,7 +10,7 @@ Previously: building a smart city React/TypeScript platform serving 110,000+ res
 
 **[prd-to-prod](https://github.com/samuelkahessay/prd-to-prod)** — Open-source agentic delivery pipeline: a PRD goes in, reviewed pull requests come out. 198 merged PRs, no human-written application code. Hosted beta retired, source available. | [gh-aw](https://github.github.com/gh-aw/) · GitHub Actions
 
-**[PP-Pedia](https://samuelkahessay.github.io/pp-history/)** — A cited history of the Microsoft Power Platform. 384 events, 635 sources. | Static HTML · Node
+**[pppedia](https://samuelkahessay.github.io/pp-history/)** — A cited history of the Microsoft Power Platform. 384 events, 635 sources. | Static HTML · Node
 
 **[Sonora](https://skahessay.dev/projects/sonora)** — AI voice memo app. Concept to App Store in 18 days, now retired. | Swift · SwiftUI · OpenAI Whisper
 
