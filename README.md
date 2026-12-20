@@ -6,12 +6,18 @@ Previously: building a smart city React/TypeScript platform serving 110,000+ res
 
 ### Projects
 
-**[Fidel](https://github.com/samuelkahessay/fidel)** — Open-source Amharic course for iOS and the web. 1,038 words, 3,320 audio clips. | Swift · SwiftUI · SwiftData
-
 **[prd-to-prod](https://github.com/samuelkahessay/prd-to-prod)** — Open-source agentic delivery pipeline: a PRD goes in, reviewed pull requests come out. 198 merged PRs, no human-written application code. Hosted beta retired, source available. | [gh-aw](https://github.github.com/gh-aw/) · GitHub Actions
 
-**[pppedia](https://samuelkahessay.github.io/pp-history/)** — A cited history of the Microsoft Power Platform. 384 events, 635 sources. | Static HTML · Node
+#### Fidel
+Open-source Amharic course built around a shared curriculum: 238 Ge'ez characters, 1,038 words, 706 phrases, and 3,320 pronunciation clips.
+- **[Fidel Web](https://github.com/samuelkahessay/fidel)** ([live](https://samuelkahessay.github.io/fidel/)) — Browser-first, offline-capable Amharic course and curriculum source. | Preact · TypeScript · IndexedDB
+- **[Fidel iOS](https://github.com/samuelkahessay/fidel-ios)** — Native iPhone app with offline lessons, tracing, iCloud sync, and an on-device Foundation Models tutor (Selam). | Swift · SwiftUI · SwiftData
 
-**[Sonora](https://skahessay.dev/projects/sonora)** — AI voice memo app. Concept to App Store in 18 days, now retired. | Swift · SwiftUI · OpenAI Whisper
+#### SquashKit & RallyIQ
+On-device squash computer vision and match analysis from a single behind-the-court camera.
+- **[SquashKit](https://huggingface.co/skahessay/squashkit)** (v0.2.0) — Open-source vision toolkit behind RallyIQ: calibrates rear-view courts, places players in metres, and tracks black or white balls across club, phone, and PSA footage (137/153 balls and 363/417 player positions on 11 held-out sources). | Python · ONNX · Core ML · PyTorch
+- **[RallyIQ](https://github.com/samuelkahessay/rallyiq)** ([web client](https://rallyiq-two.vercel.app)) — On-device squash analyzer for iPhone and mobile browsers with automatic Court Lock, movement stats, and live swing feedback—no server or video upload. | Swift · SwiftUI · Core ML · ONNX
 
-Earlier work, including SteadyTrack and CivicCheckYYC, is in the [archive](https://skahessay.dev/archive). Writing and lab work live at [skahessay.dev](https://skahessay.dev).
+---
+
+More projects—including [pppedia](https://samuelkahessay.github.io/pp-history/) (384 events, 635 sources), [Sonora](https://skahessay.dev/projects/sonora), SteadyTrack, and CivicCheckYYC—are in the [archive](https://skahessay.dev/archive). Writing and lab work live at [skahessay.dev](https://skahessay.dev).
